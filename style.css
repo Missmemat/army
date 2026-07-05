@@ -1,0 +1,458 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url("background.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+}
+
+header{
+
+background:rgba(20,35,20,.9);
+
+padding:20px;
+
+text-align:center;
+
+backdrop-filter:blur(6px);
+
+border-bottom:3px solid #8aa14b;
+
+box-shadow:0 0 20px black;
+
+}
+
+nav{
+
+margin-top:20px;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+padding:12px 18px;
+
+margin:8px;
+
+display:inline-block;
+
+background:#556B2F;
+
+border-radius:8px;
+
+transition:.3s;
+
+font-weight:bold;
+
+}
+
+nav a:hover{
+
+background:#8AA14B;
+
+transform:translateY(-3px);
+
+box-shadow:0 0 15px #8AA14B;
+
+}
+
+.hero{
+    height: calc(100vh - 150px);
+
+    background-image:
+        linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.65)),
+        url("hero.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+
+    text-align:center;
+
+}
+
+.overlay h1{
+
+    font-size:72px;
+
+    color:#d9d58a;
+
+    text-shadow:0 0 20px black;
+
+    margin-bottom:20px;
+
+}
+
+.overlay p{
+
+    font-size:30px;
+
+    color:white;
+
+    margin-bottom:40px;
+
+    text-shadow:0 0 15px black;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:18px 40px;
+
+    background:#667d2d;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#8aa14b;
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 20px #8aa14b;
+
+}
+/* Трудоустройство */
+
+.recruitment{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:100px 20px;
+
+}
+
+.recruitment-card{
+
+    width:700px;
+
+    background:rgba(20,30,20,.85);
+
+    border:2px solid #7a9441;
+
+    border-radius:20px;
+
+    padding:50px;
+
+    text-align:center;
+
+    box-shadow:0 0 30px rgba(0,0,0,.6);
+
+}
+
+.recruitment-card h2{
+
+    font-size:45px;
+
+    color:#d8d182;
+
+    margin-bottom:15px;
+
+}
+
+.subtitle{
+
+    color:#ddd;
+
+    font-size:20px;
+
+    margin-bottom:40px;
+
+}
+
+.requirements{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    background:#2b3b24;
+
+    padding:18px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.item:hover{
+
+    background:#4b6129;
+
+    transform:translateX(8px);
+
+}
+
+.item span{
+
+    color:#9bc54b;
+
+    font-size:28px;
+
+}
+
+.item p{
+
+    margin:0;
+
+    color:white;
+
+    font-size:20px;
+
+}
+
+.join-btn{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    padding:18px 40px;
+
+    background:#728d37;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.join-btn:hover{
+
+    background:#91b046;
+
+    transform:scale(1.05);
+
+}
+.page{
+
+display:flex;
+
+justify-content:center;
+
+padding:70px 20px;
+
+}
+
+.box{
+
+width:900px;
+
+background:rgba(25,35,25,.92);
+
+padding:45px;
+
+border-radius:18px;
+
+border:2px solid #7b9442;
+
+box-shadow:0 0 30px rgba(0,0,0,.5);
+
+}
+
+.box h2{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:35px;
+
+color:#d9d58a;
+
+}
+
+.rank{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+background:#2f4129;
+
+padding:18px;
+
+margin-bottom:15px;
+
+border-radius:10px;
+
+transition:.3s;
+
+}
+
+.rank:hover{
+
+background:#51692d;
+
+transform:translateX(8px);
+
+}
+
+.rank span{
+
+font-size:30px;
+
+}
+
+.rank p{
+
+margin:0;
+
+font-size:22px;
+
+color:white;
+
+}
+
+.orders{
+
+width:900px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+.order{
+
+background:#23331f;
+
+padding:30px;
+
+border-left:6px solid #91b046;
+
+border-radius:15px;
+
+transition:.3s;
+
+}
+
+.order:hover{
+
+transform:scale(1.02);
+
+box-shadow:0 0 20px #91b046;
+
+}
+
+.order h3{
+
+margin-top:0;
+
+color:#d9d58a;
+
+font-size:30px;
+
+}
+
+.order p{
+
+font-size:20px;
+
+color:white;
+
+}
+
+.charter{
+
+background:#202920;
+
+padding:30px;
+
+border-radius:12px;
+
+line-height:1.8;
+
+font-size:20px;
+
+color:white;
+
+max-height:600px;
+
+overflow:auto;
+
+}
+
+.award{
+
+background:#2f4129;
+
+padding:20px;
+
+margin:15px 0;
+
+border-radius:12px;
+
+font-size:24px;
+
+transition:.3s;
+
+}
+
+.award:hover{
+
+background:#627c36;
+
+transform:translateX(10px);
+
+}
